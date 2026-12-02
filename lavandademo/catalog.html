@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — LAVANDA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="catalog">
+  <div id="header"></div>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">НАША КОЛЛЕКЦИЯ</span>
+      <h1>Каталог букетов</h1>
+      <p>Выберите композицию, которая передаст Ваши чувства</p>
+    </section>
+
+    <section class="section">
+      <div class="catalog-toolbar">
+        <div>
+          <h2>Все букеты</h2>
+          <p>Каждый букет создаётся с вниманием к деталям</p>
+        </div>
+
+        <select id="sort">
+          <option value="default">По умолчанию</option>
+          <option value="cheap">Сначала дешевле</option>
+          <option value="expensive">Сначала дороже</option>
+        </select>
+      </div>
+
+      <div id="catalog-products" class="products"></div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+</body>
+</html>
