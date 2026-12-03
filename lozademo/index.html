@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лоза — цветы и декор в Краснодаре</title>
+<meta name="description" content="Цветочная студия Лоза: букеты, воздушные шары и декор. Краснодар, Немецкая деревня.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="logo" href="index.html">Лоза</a>
+  <nav><a href="index.html" aria-current="page">Главная</a><a href="catalog.html">Каталог</a><a href="order.html">Как заказать</a><a href="contacts.html">Контакты</a></nav>
+<button class="cart-btn" id="cartBtn" type="button" aria-label="Открыть корзину">Корзина <span class="count" id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Flowers &amp; Decor, Краснодар</p>
+    <h1>
+      <span class="line"><span>Букеты</span></span>
+      <span class="line"><span>с вниманием</span></span>
+      <span class="line"><span>к каждой детали</span></span>
+    </h1>
+    <p class="lead">Цветы, воздушные шары и декор. Соберём букет под повод и бюджет и привезём в удобное время.</p>
+    <a class="btn" href="https://t.me/+79180028232"><span>Написать в Telegram</span></a>
+  </div>
+  <svg class="vine grow" viewBox="0 0 400 560" role="img" aria-label="Растущая лоза с цветком" id="vine">
+    <path class="stem" pathLength="1" d="M200 540 C120 440 300 380 200 280 S120 120 220 40"/>
+    <g transform="translate(180 471) rotate(200)"><path class="leaf" style="--d:.9s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(207 410) rotate(-25)"><path class="leaf" style="--d:1.3s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(231 349) rotate(-15)"><path class="leaf" style="--d:1.7s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(147 211) rotate(-12)"><path class="leaf" style="--d:2.2s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(135 152) rotate(195)"><path class="leaf" style="--d:2.5s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(161 97) rotate(-30)"><path class="leaf" style="--d:2.8s" d="M0 0C20-22 50-14 58 0C42 14 14 12 0 0Z"/></g>
+    <g transform="translate(220 40)">
+      <g class="bloom">
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26"/>
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26" transform="rotate(60)"/>
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26" transform="rotate(120)"/>
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26" transform="rotate(180)"/>
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26" transform="rotate(240)"/>
+        <ellipse class="petal" cx="0" cy="-26" rx="13" ry="26" transform="rotate(300)"/>
+        <circle class="core" r="9"/>
+      </g>
+    </g>
+  </svg>
+  <p class="vine-hint">Нажмите на лозу, чтобы вырастить её заново</p>
+</section>
+
+<section class="block">
+  <h2>Из каталога</h2>
+  <div class="cards">
+    <article class="card" data-reveal>
+      <div class="pic" style="--c1:#E8B7B7;--c2:#C97B8B"></div>
+      <div class="info"><h3>Микс кустовых роз</h3><p>Букет в крафтовой упаковке с лентой.</p><div class="buy"><strong>4 100 ₽</strong><button class="add" type="button" data-name="Микс кустовых роз" data-price="4100">В корзину</button></div></div>
+    </article>
+    <article class="card" data-reveal>
+      <div class="pic" style="--c1:#E39AB5;--c2:#B3406B"></div>
+      <div class="info"><h3>Роза Кантри Блюз, 60 см</h3><p>Густая розовая пионовидная роза.</p><div class="buy"><strong>350 ₽</strong><button class="add" type="button" data-name="Роза Кантри Блюз, 60 см" data-price="350">В корзину</button></div></div>
+    </article>
+    <article class="card" data-reveal>
+      <div class="pic" style="--c1:#B8505F;--c2:#E8A98D"></div>
+      <div class="info"><h3>Плетёное кашпо</h3><p>Хризантемы и розы в бордовых и персиковых тонах.</p><div class="buy"><strong>9 500 ₽</strong><button class="add" type="button" data-name="Плетёное кашпо" data-price="9500">В корзину</button></div></div>
+    </article>
+  </div>
+  <p class="more"><a class="btn" href="catalog.html"><span>Весь каталог</span></a></p>
+</section>
+</main>
+<footer class="contacts">
+  <div>
+    <div class="logo">Лоза</div>
+    <p>Краснодар, ЖК «Немецкая деревня», Венецианская улица, 16, этаж 1</p>
+  </div>
+  <div>
+    <p>Телефон: <a href="tel:+79180028232">+7 (918) 002-82-32</a></p>
+    <p>Ежедневно с 8:00 до 22:00</p>
+    <p><a href="https://t.me/+79180028232">Telegram</a> · <a href="https://t.me/Loza_flowerstudio">канал</a> · <a href="https://vk.ru/loza_flowerstudio">ВКонтакте</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
