@@ -1,0 +1,95 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказать — Барбарис</title>
+<meta name="description" content="Соберите заказ на букет и отправьте флористу в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+<a class="logo" href="index.html">Барбарис</a>
+<nav>
+<a href="index.html">Главная</a>
+<a href="order.html" aria-current="page">Заказать</a>
+<a href="business.html">Компаниям</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+</header>
+
+<main>
+<section class="block">
+<h1 class="pt">Собрать заказ</h1>
+<p class="pl">Заполните, что знаете. Мы откроем WhatsApp с готовым сообщением, а флорист ответит и уточнит детали. Оплаты на сайте нет.</p>
+
+<form id="orderForm" class="form" autocomplete="off">
+<label>Повод
+<select name="occasion">
+<option>День рождения</option>
+<option>Свадьба</option>
+<option>Годовщина</option>
+<option>Благодарность</option>
+<option>Без повода</option>
+<option>Другое</option>
+</select>
+</label>
+
+<label>Бюджет, ₽
+<input name="budget" inputmode="numeric" placeholder="например, 3500">
+</label>
+
+<label>Дата и время
+<input name="when" placeholder="например, завтра к 18:00">
+</label>
+
+<label>Получение
+<select name="method">
+<option>Доставка</option>
+<option>Самовывоз</option>
+</select>
+</label>
+
+<label class="wide">Адрес доставки
+<input name="address" placeholder="улица, дом, подъезд">
+</label>
+
+<label class="wide">Пожелания по цветам и цветам упаковки
+<textarea name="wish" placeholder="любимые цветы, оттенки, чего не любит получатель"></textarea>
+</label>
+
+<label>Ваше имя
+<input name="name">
+</label>
+
+<button class="btn" type="submit"><span>Отправить в WhatsApp</span></button>
+</form>
+
+<p class="note" id="orderNote">Сообщение можно будет поправить в WhatsApp перед отправкой.</p>
+</section>
+</main>
+
+<footer class="foot">
+<div>
+<div class="logo">Барбарис</div>
+<p>Цветочная мастерская<br>Кемерово, Советский проспект, 39</p>
+<p>Ежедневно с 9:00 до 21:00</p>
+</div>
+
+<div>
+<p><a href="tel:+79963313749">+7 (996) 331-37-49</a></p>
+<p><a data-wa="Здравствуйте! Хочу заказать букет." href="#">Написать в WhatsApp</a></p>
+<p><a href="https://t.me/+79963313749" target="_blank" rel="noopener">Мы в Telegram</a></p>
+<p><a href="https://vk.ru/barbaris42" target="_blank" rel="noopener">Мы ВКонтакте</a></p>
+<p><a href="https://2gis.ru/kemerovo/firm/70000001043637168" target="_blank" rel="noopener">Мы в 2ГИС</a></p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
